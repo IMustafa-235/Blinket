@@ -1,0 +1,3691 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Categories</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="media.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  </head>
+  <style>
+    .categories-0 {
+      display: flex;
+      background-color: #f8f9fa;
+      overflow-y: scroll;
+      overflow-x: hidden;
+      height: 100vh; /* or any fixed height you prefer */
+      /* optional, depending on your layout needs */
+      width: 75%; /* match the width of parent */
+      margin-left: 165px; /* match the parent's margin */
+    }
+    .categories-0 {
+      background-color: #f8f9fa;
+      overflow-y: scroll;
+      overflow-x: hidden;
+    }
+    .categories-h4 {
+      padding: 10px;
+      font-size: 14px;
+      background-color: #ffffff;
+      box-shadow: 0px 0px 2px 0px #ccc;
+      border-radius: 4px;
+    }
+    .categories-beech-wala {
+      display: flex;
+      gap: 10px;
+      margin-left: 30px;
+    }
+    .categories-pela p {
+      text-align: left;
+      background-color: #f8f8f8;
+      font-size: 12px;
+      width: 60px;
+      display: flex;
+      align-items: center;
+      padding: 2px;
+      gap: 5px;
+      margin-left: 10px;
+      border-radius: 3px;
+    }
+    .categories-pela {
+      width: 165px;
+      height: 310px;
+      background-color: white;
+      box-shadow: 0px 0px 1px 0px #ccc;
+      display: flex;
+      flex-direction: column;
+      margin-top: 7px;
+      cursor: pointer;
+    }
+    .categories-pela,
+    .categories-pela img {
+      border-radius: 13px;
+    }
+    .sfa button {
+      background-color: #f0fff1;
+      margin-right: 10px;
+      color: darkgreen;
+      border-color: green;
+      border-radius: 14px;
+      width: 70px;
+      height: 40px;
+      margin-top: 10px;
+      font-size: 14px;
+      cursor: pointer;
+      align-items: center;
+    }
+    .overflow {
+      display: flex;
+      flex-direction: column;
+    }
+    .category-detail {
+      margin-top: 10px;
+      margin-left: 160px;
+      background-color: white;
+      box-shadow: 0px 3px 2px 0px #ccc;
+      width: 75%;
+      margin-bottom: 50px;
+    }
+    .detail-1 h3 {
+      color: #46494c;
+      padding: 10px;
+      font-size: 22px;
+      margin-left: 40px;
+      padding-top: 20px;
+    }
+    .detail-1 p {
+      color: grey;
+      margin-left: 50px;
+      line-height: 23px;
+      padding-right: 5px;
+    }
+    .detail-2 h3 {
+      color: #46494c;
+      padding: 10px;
+      font-size: 22px;
+      margin-left: 40px;
+      padding-top: 20px;
+    }
+    .detail-2 p {
+      margin-left: 50px;
+      line-height: 23px;
+      padding-right: 5px;
+      color: grey;
+    }
+    .knd {
+      padding: 50px;
+      margin-top: 60px;
+    }
+    .knd p {
+      color: grey;
+    }
+    .knd h3 {
+      color: #46494c;
+    }
+    .parenttt {
+      display: flex;
+      justify-content: space-evenly;
+      align-items: center;
+    }
+    .parenttt h2 {
+      font-size: large;
+      margin-bottom: 20px;
+      font-weight: 500;
+    }
+    .parenttt-1 {
+      width: 550px;
+    }
+    .parenttt-2 {
+      margin-top: -70px;
+      margin-right: 30px;
+    }
+    ol {
+      font-size: 13px;
+      color: darkgreen;
+    }
+    ol li {
+      margin-top: 5px;
+    }
+    .parenttt-3 {
+      margin-top: -30px;
+      color: grey;
+    }
+    ul {
+      list-style: none;
+      font-size: 13px;
+    }
+    ul li {
+      margin-top: 5px;
+    }
+  </style>
+  <body>
+    <div class="overlay"></div>
+    <section class="slider hide">
+      <div class="slider-heading">
+        <h3><strong>My Cart</strong></h3>
+        <i class="fa-solid fa-xmark"></i>
+      </div>
+      <div class="slider-main">
+        <div class="slider-main-1">
+          <h5>Your Total Savings</h5>
+          <h5><strong>₹20</strong></h5>
+        </div>
+        <div class="slider-main-2">
+          <div class="slider1">
+            <img style="width: 70px" src="15-mins-filled.avif" alt="" />
+            <div class="iwantflex">
+              <h4><strong>Delivery in 8 minutes</strong></h4>
+              <p>Shipment of 3 items</p>
+            </div>
+          </div>
+          <div class="slider2">
+            <img
+              width="70px"
+              style="box-shadow: 0px 0px 1px 0px; border-radius: 10px"
+              src="images/5ee4441d-9109-48fa-9343-f5ce82b905a6.avif"
+              alt=""
+            />
+            <div class="iwantflex">
+              <p>Amul Taaza Toned</p>
+              <h6>Milk</h6>
+              <h6>500 ml</h6>
+              <h6>₹30</h6>
+            </div>
+            <div class="counter">
+              <p style="font-size: 25px">-</p>
+              <p>2</p>
+              <p>+</p>
+            </div>
+          </div>
+          <div class="slider2">
+            <img
+              width="70px"
+              style="box-shadow: 0px 0px 1px 0px; border-radius: 10px"
+              src="ac3d1c56-641d-4877-9d8e-cf1d8c3dd287.avif"
+              alt=""
+            />
+            <div class="iwantflex">
+              <p>Trident Spearmint</p>
+              <h6>Gum (Sugar Free)</h6>
+              <h6>1 pack (14 pieces)</h6>
+              <h6>₹180 ₹190</h6>
+            </div>
+            <div class="counter">
+              <p style="font-size: 25px">-</p>
+              <p>1</p>
+              <p>+</p>
+            </div>
+          </div>
+          <div class="slider2">
+            <img
+              width="70px"
+              style="box-shadow: 0px 0px 1px 0px; border-radius: 10px"
+              src="f77ef89d-0a4f-4a42-9a57-a2c0108a237d.avif"
+              alt=""
+            />
+            <div class="iwantflex">
+              <p>Trident Tropical</p>
+              <h6>Twist Gum Sugar</h6>
+              <h6>1 pack (14 pieces)</h6>
+              <h6>₹180 ₹190</h6>
+            </div>
+            <div class="counter">
+              <p style="font-size: 25px">-</p>
+              <p>6</p>
+              <p>+</p>
+            </div>
+          </div>
+        </div>
+        <div class="slider-main-3">
+          <h4>Bill details</h4>
+          <div class="main-3-1">
+            <div style="display: flex; gap: 10px">
+              <p><i class="fa-regular fa-file"></i></p>
+              <p>Items total</p>
+              <div class="blue">saved ₹20</div>
+            </div>
+            <div class="price" style="display: flex; gap: 4px">
+              <a style="text-decoration: line-through">₹410</a>
+              <p>₹390</p>
+            </div>
+          </div>
+          <div class="main-3-2">
+            <div class="main-3-2-1">
+              <p><i class="fa-solid fa-bag-shopping"></i>Delivery charge</p>
+            </div>
+            <div style="display: flex; font-size: 12px; gap: 4px">
+              <p style="text-decoration: line-through">₹25</p>
+              <p style="color: blue">FREE</p>
+            </div>
+          </div>
+          <div class="main-3-2">
+            <div class="main-3-2-1">
+              <p><i class="fa-solid fa-bag-shopping"></i>Handing charge</p>
+            </div>
+            <div style="display: flex; font-size: 12px; gap: 4px">
+              <p>₹2</p>
+            </div>
+          </div>
+          <div class="main-3-2">
+            <div class="main-3-2-1">
+              <strong><p>Grand Total</p></strong>
+            </div>
+            <div>
+              <strong><p>₹392</p></strong>
+            </div>
+          </div>
+        </div>
+        <div class="blueblue">
+          <p>Your Total Savings</p>
+          <p>₹20</p>
+        </div>
+        <div class="slider-ka-box">
+          <strong><h4>Cancellation Policy</h4></strong>
+          <p>
+            Orders cannot be cancelled once packed for delivery. In case of
+            unexpected delays, a refund will be provided, if applicable.
+          </p>
+        </div>
+        <div class="slider-last">
+          <div class="pella">
+            <p>₹392</p>
+            <p>TOTAL</p>
+          </div>
+          <div class="dussra"><p>Login to Proceed ></p></div>
+        </div>
+      </div>
+    </section>
+    <header>
+      <div class="headerleft">
+        <div class="logo">
+          <a href="#"
+            ><svg
+              width="134"
+              height="30"
+              viewBox="0 0 114 30"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M14.3342 7.186C16.2619 7.186 17.9832 7.66644 19.4978 8.62732C21.0262 9.57447 22.2242 10.9197 23.0917 12.663C23.9316 14.3377 24.3516 16.3075 24.3516 18.5724C24.3516 20.7687 23.9316 22.7316 23.0917 24.4612C22.2517 26.1908 21.0675 27.5429 19.5391 28.5175C17.9969 29.5058 16.2619 30 14.3342 30C12.9297 30 11.6078 29.7117 10.3685 29.1352C9.12927 28.5587 8.06901 27.7488 7.18775 26.7056V29.4852H0V0H7.18775V10.4598C8.06901 9.41661 9.12927 8.61359 10.3685 8.05079C11.6078 7.47426 12.9297 7.186 14.3342 7.186ZM12.1861 24.0494C13.2051 24.0494 14.1139 23.8161 14.9125 23.3493C15.7112 22.8826 16.3377 22.2306 16.7921 21.3933C17.2465 20.5697 17.4737 19.6294 17.4737 18.5724C17.4737 17.5429 17.2465 16.6095 16.7921 15.7721C16.3377 14.9348 15.7112 14.2828 14.9125 13.8161C14.1139 13.3493 13.2051 13.116 12.1861 13.116C11.2223 13.116 10.3617 13.3493 9.60432 13.8161C8.84699 14.269 8.2549 14.9073 7.82804 15.731C7.40118 16.5683 7.18775 17.5154 7.18775 18.5724C7.18775 19.6294 7.40118 20.5765 7.82804 21.4139C8.2549 22.2375 8.84699 22.8826 9.60432 23.3493C10.3617 23.8161 11.2223 24.0494 12.1861 24.0494Z"
+                fill="#F8CB46"
+              ></path>
+              <path
+                d="M25.3356 29.4852V0H32.5233V29.4852H25.3356Z"
+                fill="#F8CB46"
+              ></path>
+              <path
+                d="M34.5607 29.4852V7.68016H41.7071V29.4852H34.5607Z"
+                fill="#F8CB46"
+              ></path>
+              <path
+                d="M57.2319 7.186C58.7603 7.186 60.1372 7.5429 61.3627 8.25669C62.5882 8.95676 63.5521 9.94509 64.2544 11.2217C64.9291 12.512 65.2664 13.9739 65.2664 15.6074V29.4852H58.4092V17.2135C58.4092 16.4173 58.2508 15.7104 57.9341 15.0927C57.6312 14.4612 57.1974 13.9739 56.6329 13.6307C56.0821 13.2876 55.4349 13.116 54.6914 13.116C53.9891 13.116 53.3419 13.2876 52.7498 13.6307C52.1577 13.9602 51.6965 14.4132 51.366 14.9897C51.0218 15.5388 50.8496 16.1839 50.8496 16.9252L50.8083 29.4852H43.6619V7.68016H50.8083V10.1716C51.483 9.23816 52.3849 8.51064 53.5141 7.98902C54.6432 7.45367 55.8824 7.186 57.2319 7.186Z"
+                fill="#F8CB46"
+              ></path>
+              <path
+                d="M81.0597 17.2135L89.1769 29.4852H81.0597L76.3091 21.7639L74.1198 24.2965V29.4852H66.932V0H74.1198V16.2869L81.0184 7.68016H89.1356L81.0597 17.2135Z"
+                fill="#F8CB46"
+              ></path>
+              <path
+                d="M34.5569 0.00232667H41.7267V5.59207H34.5569V0.00232667Z"
+                fill="#F8CB46"
+              ></path>
+              <path
+                d="M90.3176 29.4198V7.61479H97.464V29.4198H90.3176Z"
+                fill="#54B226"
+              ></path>
+              <path
+                d="M112.575 23.2634L114 27.855C113.353 28.4727 112.534 28.9737 111.542 29.3581C110.564 29.7424 109.607 29.9346 108.671 29.9346C107.322 29.9346 106.117 29.6395 105.057 29.0492C103.996 28.4452 103.17 27.6079 102.578 26.5372C101.986 25.494 101.69 24.2929 101.69 22.9339V13.3183H98.819V7.61479H101.69V0.00241089H108.547V7.61479H113.071V13.3183H108.547V21.6161C108.547 22.3162 108.733 22.8859 109.105 23.3251C109.477 23.7644 109.952 23.984 110.53 23.984C110.943 23.984 111.329 23.9223 111.687 23.7987C112.045 23.6752 112.341 23.4967 112.575 23.2634Z"
+                fill="#54B226"
+              ></path>
+              <path
+                d="M90.2609 0.00241089H97.4307V5.59215H90.2609V0.00241089Z"
+                fill="#54B226"
+              ></path>
+            </svg>
+          </a>
+        </div>
+        <div class="headeraddress">
+          <h3>Delivery in 8 minutes</h3>
+          <p class="manga">
+            Hyderabad, LLL, Pakistan
+            <img
+              src="https://img.icons8.com/?size=100&id=aVM0CHwkTZGB&format=png&color=000000"
+              alt=""
+              style="height: 12px; transform: rotate(180deg)"
+            />
+          </p>
+        </div>
+      </div>
+      <form class="searchbox">
+        <button><i class="fa-solid fa-magnifying-glass"></i></button>
+        <input type="text" />
+      </form>
+      <div class="headerbtn">
+        <button>Login</button>
+        <button class="my-cart" style="cursor: pointer" onclick="">
+          <i class="fa-solid fa-cart-shopping"></i> My Cart
+        </button>
+      </div>
+    </header>
+
+    <div class="categories">
+      <div class="categories-0">
+        <div class="overflow">
+          <div class="first-img" style="margin-top: 20px">
+            <img
+              width="45px"
+              src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/app/images/category/cms_images/icon/940_1643445382163.png"
+              alt=""
+            />
+            <p style="font-size: 12px; margin-top: -20px">Chips and</p>
+            <p style="font-size: 12px; margin-bottom: 13px">Crisps</p>
+          </div>
+          <div class="first-img" style="margin-top: 10px">
+            <img
+              width="45px"
+              src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/app/images/category/cms_images/icon/107_1643445091063.png"
+              alt=""
+            />
+            <p style="font-size: 12px; margin-top: -20px">Chips and</p>
+            <p style="font-size: 12px; margin-bottom: 13px">Crisps</p>
+          </div>
+          <div class="first-img" style="margin-top: 10px">
+            <img
+              width="45px"
+              src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/app/images/category/cms_images/icon/29_1647516811054.png"
+              alt=""
+            />
+            <p style="font-size: 12px; margin-top: -20px">Chips and</p>
+            <p style="font-size: 12px; margin-bottom: 13px">Crisps</p>
+          </div>
+          <div class="first-img" style="margin-top: 10px">
+            <img
+              width="45px"
+              src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/app/images/category/cms_images/icon/316_1643445356931.png"
+              alt=""
+            />
+            <p style="font-size: 12px; margin-top: -20px">Chips and</p>
+            <p style="font-size: 12px; margin-bottom: 13px">Crisps</p>
+          </div>
+          <div class="first-img" style="margin-top: 10px">
+            <img
+              width="45px"
+              src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/app/images/category/cms_images/icon/1178_1643445391732.png"
+              alt=""
+            />
+            <p style="font-size: 12px; margin-top: -20px">Chips and</p>
+            <p style="font-size: 12px; margin-bottom: 13px">Crisps</p>
+          </div>
+          <div class="first-img" style="margin-top: 10px">
+            <img
+              width="45px"
+              src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/app/images/category/cms_images/icon/156_1643445347481.png"
+              alt=""
+            />
+            <p style="font-size: 12px; margin-top: -20px">Chips and</p>
+            <p style="font-size: 12px; margin-bottom: 13px">Crisps</p>
+          </div>
+          <div class="first-img" style="margin-top: 10px">
+            <img
+              width="45px"
+              src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/app/images/category/cms_images/icon/80_1643446014772.png"
+              alt=""
+            />
+            <p style="font-size: 12px; margin-top: -20px">Chips and</p>
+            <p style="font-size: 12px; margin-bottom: 13px">Crisps</p>
+          </div>
+          <div class="first-img" style="margin-top: 10px">
+            <img
+              width="45px"
+              src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=90/app/images/category/cms_images/icon/29_1647516811054.png"
+              alt=""
+            />
+            <p style="font-size: 12px; margin-top: -20px">Chips and</p>
+            <p style="font-size: 12px; margin-bottom: 13px">Crisps</p>
+          </div>
+        </div>
+        <div class="asfgfa">
+          <div class="categories-h4"><h4>Buy Snacks & Munchies Online</h4></div>
+          <div class="categories-beech-wala">
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/app/assets/products/sliding_images/jpeg/26f0f0ca-1e4d-4f69-b7c4-e99472ecf993.jpg?ts=1728051400"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Bingo Orignal Style Chilli Potato Chips</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >4 x 43 G</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹70</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/b4992782-f47e-4fda-a0c6-4c9e422b9654.png"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Lay's West Indies Hot n Sweet Chilli Flavour</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >48 g</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹50</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/8e3a3fc7-66cf-403f-ae22-a5ccb07103c7.png"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Lay's American Style Cream
+              </strong>
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >67 g</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹30</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/a462e780-3f6f-47df-a451-1e63791d175b.jpg?ts=1740848082"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Bingo Orignal Style Chilli Potato Chips</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >4 x 43 G</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹70</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/068dcd7a-7ba7-4f9b-a4e6-2d9e54a19c40.jpg?ts=1743618363"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Bingo Orignal Style Chilli Potato Chips</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >4 x 43 G</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹70</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/app/assets/products/sliding_images/jpeg/28e2bfb3-ca64-432f-916e-32cac6ede709.jpg?ts=1726832118"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Bingo Orignal Style Chilli Potato Chips</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >4 x 43 G</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹70</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="categories-beech-wala">
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/01f742e6-fa7a-4dfa-97b9-cd901df4033b.jpg?ts=1740568991"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Bingo Orignal Style Chilli Potato Chips</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >4 x 43 G</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹70</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/89af395f-159b-4e44-a742-cb4872891bc8.jpg?ts=1740469340"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Lay's West Indies Hot n Sweet Chilli Flavour</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >48 g</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹50</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/app/assets/products/sliding_images/jpeg/637aa24b-46a7-42a3-9fb6-ee8d524caf05.jpg?ts=1727092588"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Lay's American Style Cream
+              </strong>
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >67 g</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹30</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/f55e87f5-ecab-4d91-aca9-62883084374d.png"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Bingo Orignal Style Chilli Potato Chips</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >4 x 43 G</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹70</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/5c08e662-9e5d-443c-8c36-8c91f0bd38db.jpg?ts=1741077570"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Bingo Orignal Style Chilli Potato Chips</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >4 x 43 G</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹70</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/app/assets/products/sliding_images/jpeg/9cd33036-75f2-4791-9c29-3f704afc7a08.jpg?ts=1728051425"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Bingo Orignal Style Chilli Potato Chips</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >4 x 43 G</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹70</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="categories-beech-wala">
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=450/app/images/products/sliding_image/116824a.jpg?ts=1689762986"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Bingo Orignal Style Chilli Potato Chips</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >4 x 43 G</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹70</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/a6a21e4e-7f2a-45d6-aaba-e13a929fc0cd.jpg?ts=1743065802"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Lay's West Indies Hot n Sweet Chilli Flavour</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >48 g</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹50</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/d23be555-e739-4a7b-ab8a-4f1d0b237b48.jpg?ts=1736324773"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Lay's American Style Cream
+              </strong>
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >67 g</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹30</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/74f8ee91-0bef-4afd-9d46-31cab65229df.png"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Bingo Orignal Style Chilli Potato Chips</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >4 x 43 G</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹70</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/e9948240-fc8b-4b37-93c9-208ca433eb3d.png"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Bingo Orignal Style Chilli Potato Chips</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >4 x 43 G</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹70</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/e05dc2bf-ece6-457e-b81d-00aca3024d8f.jpg?ts=1743618395"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Bingo Orignal Style Chilli Potato Chips</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >4 x 43 G</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹70</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="categories-beech-wala">
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/01f742e6-fa7a-4dfa-97b9-cd901df4033b.jpg?ts=1740568991"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Bingo Orignal Style Chilli Potato Chips</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >4 x 43 G</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹70</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/89af395f-159b-4e44-a742-cb4872891bc8.jpg?ts=1740469340"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Lay's West Indies Hot n Sweet Chilli Flavour</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >48 g</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹50</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/app/assets/products/sliding_images/jpeg/637aa24b-46a7-42a3-9fb6-ee8d524caf05.jpg?ts=1727092588"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Lay's American Style Cream
+              </strong>
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >67 g</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹30</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/f55e87f5-ecab-4d91-aca9-62883084374d.png"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Bingo Orignal Style Chilli Potato Chips</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >4 x 43 G</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹70</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/5c08e662-9e5d-443c-8c36-8c91f0bd38db.jpg?ts=1741077570"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Bingo Orignal Style Chilli Potato Chips</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >4 x 43 G</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹70</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/app/assets/products/sliding_images/jpeg/9cd33036-75f2-4791-9c29-3f704afc7a08.jpg?ts=1728051425"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Bingo Orignal Style Chilli Potato Chips</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >4 x 43 G</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹70</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="categories-beech-wala">
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/app/assets/products/sliding_images/jpeg/26f0f0ca-1e4d-4f69-b7c4-e99472ecf993.jpg?ts=1728051400"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Bingo Orignal Style Chilli Potato Chips</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >4 x 43 G</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹70</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/b4992782-f47e-4fda-a0c6-4c9e422b9654.png"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Lay's West Indies Hot n Sweet Chilli Flavour</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >48 g</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹50</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/8e3a3fc7-66cf-403f-ae22-a5ccb07103c7.png"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Lay's American Style Cream
+              </strong>
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >67 g</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹30</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/a462e780-3f6f-47df-a451-1e63791d175b.jpg?ts=1740848082"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Bingo Orignal Style Chilli Potato Chips</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >4 x 43 G</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹70</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/068dcd7a-7ba7-4f9b-a4e6-2d9e54a19c40.jpg?ts=1743618363"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Bingo Orignal Style Chilli Potato Chips</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >4 x 43 G</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹70</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/app/assets/products/sliding_images/jpeg/28e2bfb3-ca64-432f-916e-32cac6ede709.jpg?ts=1726832118"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Bingo Orignal Style Chilli Potato Chips</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >4 x 43 G</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹70</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="categories-beech-wala">
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/01f742e6-fa7a-4dfa-97b9-cd901df4033b.jpg?ts=1740568991"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Bingo Orignal Style Chilli Potato Chips</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >4 x 43 G</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹70</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/89af395f-159b-4e44-a742-cb4872891bc8.jpg?ts=1740469340"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Lay's West Indies Hot n Sweet Chilli Flavour</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >48 g</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹50</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/app/assets/products/sliding_images/jpeg/637aa24b-46a7-42a3-9fb6-ee8d524caf05.jpg?ts=1727092588"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Lay's American Style Cream
+              </strong>
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >67 g</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹30</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/f55e87f5-ecab-4d91-aca9-62883084374d.png"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Bingo Orignal Style Chilli Potato Chips</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >4 x 43 G</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹70</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/5c08e662-9e5d-443c-8c36-8c91f0bd38db.jpg?ts=1741077570"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Bingo Orignal Style Chilli Potato Chips</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >4 x 43 G</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹70</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/app/assets/products/sliding_images/jpeg/9cd33036-75f2-4791-9c29-3f704afc7a08.jpg?ts=1728051425"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Bingo Orignal Style Chilli Potato Chips</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >4 x 43 G</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹70</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="categories-beech-wala">
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=450/app/images/products/sliding_image/116824a.jpg?ts=1689762986"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Bingo Orignal Style Chilli Potato Chips</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >4 x 43 G</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹70</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/a6a21e4e-7f2a-45d6-aaba-e13a929fc0cd.jpg?ts=1743065802"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Lay's West Indies Hot n Sweet Chilli Flavour</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >48 g</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹50</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/d23be555-e739-4a7b-ab8a-4f1d0b237b48.jpg?ts=1736324773"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Lay's American Style Cream
+              </strong>
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >67 g</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹30</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/74f8ee91-0bef-4afd-9d46-31cab65229df.png"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Bingo Orignal Style Chilli Potato Chips</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >4 x 43 G</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹70</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/e9948240-fc8b-4b37-93c9-208ca433eb3d.png"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Bingo Orignal Style Chilli Potato Chips</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >4 x 43 G</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹70</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/e05dc2bf-ece6-457e-b81d-00aca3024d8f.jpg?ts=1743618395"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Bingo Orignal Style Chilli Potato Chips</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >4 x 43 G</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹70</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="categories-beech-wala">
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/01f742e6-fa7a-4dfa-97b9-cd901df4033b.jpg?ts=1740568991"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Bingo Orignal Style Chilli Potato Chips</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >4 x 43 G</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹70</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/89af395f-159b-4e44-a742-cb4872891bc8.jpg?ts=1740469340"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Lay's West Indies Hot n Sweet Chilli Flavour</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >48 g</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹50</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/app/assets/products/sliding_images/jpeg/637aa24b-46a7-42a3-9fb6-ee8d524caf05.jpg?ts=1727092588"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Lay's American Style Cream
+              </strong>
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >67 g</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹30</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/f55e87f5-ecab-4d91-aca9-62883084374d.png"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Bingo Orignal Style Chilli Potato Chips</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >4 x 43 G</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹70</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/5c08e662-9e5d-443c-8c36-8c91f0bd38db.jpg?ts=1741077570"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Bingo Orignal Style Chilli Potato Chips</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >4 x 43 G</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹70</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/app/assets/products/sliding_images/jpeg/9cd33036-75f2-4791-9c29-3f704afc7a08.jpg?ts=1728051425"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Bingo Orignal Style Chilli Potato Chips</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >4 x 43 G</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹70</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="categories-beech-wala">
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/app/assets/products/sliding_images/jpeg/26f0f0ca-1e4d-4f69-b7c4-e99472ecf993.jpg?ts=1728051400"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Bingo Orignal Style Chilli Potato Chips</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >4 x 43 G</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹70</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/b4992782-f47e-4fda-a0c6-4c9e422b9654.png"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Lay's West Indies Hot n Sweet Chilli Flavour</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >48 g</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹50</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/8e3a3fc7-66cf-403f-ae22-a5ccb07103c7.png"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Lay's American Style Cream
+              </strong>
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >67 g</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹30</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/a462e780-3f6f-47df-a451-1e63791d175b.jpg?ts=1740848082"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Bingo Orignal Style Chilli Potato Chips</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >4 x 43 G</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹70</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/068dcd7a-7ba7-4f9b-a4e6-2d9e54a19c40.jpg?ts=1743618363"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Bingo Orignal Style Chilli Potato Chips</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >4 x 43 G</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹70</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/app/assets/products/sliding_images/jpeg/28e2bfb3-ca64-432f-916e-32cac6ede709.jpg?ts=1726832118"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Bingo Orignal Style Chilli Potato Chips</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >4 x 43 G</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹70</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="categories-beech-wala">
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/01f742e6-fa7a-4dfa-97b9-cd901df4033b.jpg?ts=1740568991"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Bingo Orignal Style Chilli Potato Chips</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >4 x 43 G</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹70</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/89af395f-159b-4e44-a742-cb4872891bc8.jpg?ts=1740469340"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Lay's West Indies Hot n Sweet Chilli Flavour</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >48 g</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹50</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/app/assets/products/sliding_images/jpeg/637aa24b-46a7-42a3-9fb6-ee8d524caf05.jpg?ts=1727092588"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Lay's American Style Cream
+              </strong>
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >67 g</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹30</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/f55e87f5-ecab-4d91-aca9-62883084374d.png"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Bingo Orignal Style Chilli Potato Chips</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >4 x 43 G</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹70</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/5c08e662-9e5d-443c-8c36-8c91f0bd38db.jpg?ts=1741077570"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Bingo Orignal Style Chilli Potato Chips</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >4 x 43 G</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹70</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/app/assets/products/sliding_images/jpeg/9cd33036-75f2-4791-9c29-3f704afc7a08.jpg?ts=1728051425"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Bingo Orignal Style Chilli Potato Chips</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >4 x 43 G</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹70</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="categories-beech-wala">
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=450/app/images/products/sliding_image/116824a.jpg?ts=1689762986"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Bingo Orignal Style Chilli Potato Chips</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >4 x 43 G</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹70</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/a6a21e4e-7f2a-45d6-aaba-e13a929fc0cd.jpg?ts=1743065802"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Lay's West Indies Hot n Sweet Chilli Flavour</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >48 g</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹50</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/d23be555-e739-4a7b-ab8a-4f1d0b237b48.jpg?ts=1736324773"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Lay's American Style Cream
+              </strong>
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >67 g</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹30</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/74f8ee91-0bef-4afd-9d46-31cab65229df.png"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Bingo Orignal Style Chilli Potato Chips</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >4 x 43 G</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹70</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/e9948240-fc8b-4b37-93c9-208ca433eb3d.png"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Bingo Orignal Style Chilli Potato Chips</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >4 x 43 G</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹70</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/e05dc2bf-ece6-457e-b81d-00aca3024d8f.jpg?ts=1743618395"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Bingo Orignal Style Chilli Potato Chips</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >4 x 43 G</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹70</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="categories-beech-wala">
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/01f742e6-fa7a-4dfa-97b9-cd901df4033b.jpg?ts=1740568991"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Bingo Orignal Style Chilli Potato Chips</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >4 x 43 G</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹70</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/89af395f-159b-4e44-a742-cb4872891bc8.jpg?ts=1740469340"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Lay's West Indies Hot n Sweet Chilli Flavour</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >48 g</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹50</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/app/assets/products/sliding_images/jpeg/637aa24b-46a7-42a3-9fb6-ee8d524caf05.jpg?ts=1727092588"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Lay's American Style Cream
+              </strong>
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >67 g</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹30</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/f55e87f5-ecab-4d91-aca9-62883084374d.png"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Bingo Orignal Style Chilli Potato Chips</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >4 x 43 G</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹70</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/da/cms-assets/cms/product/5c08e662-9e5d-443c-8c36-8c91f0bd38db.jpg?ts=1741077570"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Bingo Orignal Style Chilli Potato Chips</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >4 x 43 G</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹70</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+
+            <div class="categories-pela">
+              <img
+                width="100%"
+                src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=360/app/assets/products/sliding_images/jpeg/9cd33036-75f2-4791-9c29-3f704afc7a08.jpg?ts=1728051425"
+                alt=""
+              />
+              <p><img src="15-mins.avif" alt="" width="15px" /> 8 mins</p>
+              <strong style="font-size: 12px; padding: 10px"
+                >Bingo Orignal Style Chilli Potato Chips</strong
+              >
+              <span style="font-size: 12px; margin-left: 10px; color: grey"
+                >4 x 43 G</span
+              >
+              <div
+                class="sfa"
+                style="display: flex; justify-content: space-between"
+              >
+                <div
+                  class="sahdf"
+                  style="display: flex; flex-direction: column"
+                >
+                  <strong
+                    style="font-size: 12px; margin-left: 10px; margin-top: 10px"
+                    >₹70</strong
+                  >
+                  <span
+                    style="
+                      color: grey;
+                      text-decoration: line-through;
+                      font-size: 12px;
+                      margin-left: 10px;
+                      margin-top: 5px;
+                    "
+                    >₹80</span
+                  >
+                </div>
+                <button>Add</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="category-detail">
+      <div class="detail-1">
+        <h3>Namkeen Snacks</h3>
+        <p>
+          Namkeen for savory snacks is a Hindi word and an integral part of
+          Indian cuisine. These snacks have many flavors and textures, such as
+          spicy and tangy or lightly salted and sweet. Traditionally,
+          ingredients like lentils, chickpea flour, peanuts, and various spices
+          are used to make Namkeen snacks. The meaning of Namkeen has changed
+          over time to include other ingredients like millet, corn, different
+          beans, and other legumes, which shows the shift in dietary preferences
+          and increased health consciousness of modern consumers.
+        </p>
+        <p style="padding-top: 40px">
+          Namkeen snacks are a category of Indian savory that is characterized
+          by a salty taste. They can be eaten alone or used as side dishes
+          during meals. During festivals, family gatherings, or everyday tea
+          times people prefer having namkeens.
+        </p>
+      </div>
+      <div class="detail-2">
+        <h3 style="margin-top: 40px">Types Of namkeen</h3>
+        <p>
+          Here is a comprehensive list of some common types of Namkeen snacks
+          while focusing on listed products:
+        </p>
+        <p style="padding-top: 30 px">
+          <span style="color: #46494c; font-weight: bold"
+            >Millet-based namkeen: </span
+          ><span
+            >These serve as healthy alternatives for traditional namkeen made
+            from fiber-rich nutrients-rich millets.</span
+          >
+        </p>
+        <p style="margin-top: 40px">
+          Example: Nutritious “Eat Better Co Chatpata Millet Namkeen Mixture”- A
+          blend of different kinds of millets with piquant spice mix.
+        </p>
+
+        <p style="padding-top: 50px">
+          <span style="color: #7f7f7f; font-weight: bolder"
+            >Millet-based namkeen: </span
+          ><span
+            >These serve as healthy alternatives for traditional namkeen made
+            from fiber-rich nutrients-rich millets.</span
+          >
+        </p>
+        <p style="margin-top: 20px">
+          Example: Nutritious “Eat Better Co Chatpata Millet Namkeen Mixture”- A
+          blend of different kinds of millets with piquant spice mix.
+        </p>
+      </div>
+
+      <div class="detail-1">
+        <h3 style="padding-top: 40px; padding-bottom: 25px">
+          Namkeen Snacks Nutritional Values
+        </h3>
+        <p>
+          Namkeen for savory snacks is a Hindi word and an integral part of
+          Indian cuisine. These snacks have many flavors and textures, such as
+          spicy and tangy or lightly salted and sweet. Traditionally,
+          ingredients like lentils, chickpea flour, peanuts, and various spices
+          are used to make Namkeen snacks. The meaning of Namkeen has changed
+          over time to include other ingredients like millet, corn, different
+          beans, and other legumes, which shows the shift in dietary preferences
+          and increased health consciousness of modern consumers.
+        </p>
+        <p style="padding-top: 40px">
+          Namkeen snacks are a category of Indian savory that is characterized
+          by a salty taste. They can be eaten alone or used as side dishes
+          during meals. During festivals, family gatherings, or everyday tea
+          times people prefer having namkeens.
+        </p>
+      </div>
+      <div class="detail-2">
+        <h3 style="margin-top: 40px">Types Of namkeen</h3>
+        <p>
+          Here is a comprehensive list of some common types of Namkeen snacks
+          while focusing on listed products:
+        </p>
+        <p style="padding-top: 30 px">
+          <span style="color: #7f7f7f; font-weight: bold"
+            >Millet-based namkeen: </span
+          ><span
+            >These serve as healthy alternatives for traditional namkeen made
+            from fiber-rich nutrients-rich millets.</span
+          >
+        </p>
+        <p style="margin-top: 40px">
+          Example: Nutritious “Eat Better Co Chatpata Millet Namkeen Mixture”- A
+          blend of different kinds of millets with piquant spice mix.
+        </p>
+
+        <p style="padding-top: 50px">
+          <span style="color: #7f7f7f; font-weight: bolder"
+            >Millet-based namkeen: </span
+          ><span
+            >These serve as healthy alternatives for traditional namkeen made
+            from fiber-rich nutrients-rich millets.</span
+          >
+        </p>
+        <p style="margin-top: 20px">
+          Example: Nutritious “Eat Better Co Chatpata Millet Namkeen Mixture”- A
+          blend of different kinds of millets with piquant spice mix.
+        </p>
+      </div>
+
+      <div class="knd">
+        <p style="margin-bottom: 20px">Frequently Asked Questions</p>
+        <h3>Can Namkeen snacks be considered as healthy food items?</h3>
+        <p style="margin-top: 30px">
+          Even though there are variations in the nutritional content of these
+          snacks, many offer health advantages. For instance, high levels of
+          natural proteins, dietary fiber, and essential vitamins could be
+          present in snacks made from ingredients such as millets, pulses, and
+          nuts only. Nonetheless, quantities should be limited while choosing
+          those with less salt content and unhealthy fats.
+        </p>
+
+        <h3 style="margin-top: 60px">
+          Do makers of Namkeen snacks have dietary guidelines?
+        </h3>
+        <p style="margin-top: 30px">
+          Yes, most Namkeen snacks cater to specific diets. For example,
+          chickpea flour or millet-made options may suit those who need
+          gluten-free meal plans. Also, there is the availability of low-sodium
+          or low-fat versions by some companies when considering individuals
+          with certain medical conditions.
+        </p>
+
+        <h3 style="margin-top: 60px">
+          What is the best way to store Namkeen snacks so that they remain
+          fresh?
+        </h3>
+        <p style="margin-top: 30px">
+          Namkeen Snacks should be kept in air-tight containers/resealable bags
+          to avoid getting dampened by moisture/air/light (as much as possible)
+          which in turn helps maintain their freshness. They should therefore
+          always be stored away from direct sunlight in cool dry places to
+          ensure they remain crispier and last longer.
+        </p>
+
+        <p style="margin-top: 20px; margin-bottom: 20px">
+          There are various other ways that Namkeen Snacks can be enjoyed aside
+          from eating them directly as finger food. These include:
+        </p>
+
+        <p style="margin-top: 20px; margin-bottom: 30px">
+          Mixing with Salads for Crunch
+        </p>
+
+        <p style="margin-top: 20px; margin-bottom: 30px">
+          Using them As Soup Toppings Or Chaats
+        </p>
+
+        <p style="margin-top: 20px; margin-bottom: 30px">
+          Combining Them In Trail Mix Or Granola Bars To Add Nutritional Value
+        </p>
+
+        <p style="margin-top: 20px; margin-bottom: 30px">
+          Crushing And Using Them As Coatings For Baked Or Fried Foods So As To
+          Have Extra Taste And Crunch.
+        </p>
+      </div>
+
+      <div class="parenttt">
+        <div class="parenttt-1">
+          <h2>Buy Namkeen Snacks at Online grocery store in india</h2>
+          <p style="color: grey; font-size: 12px">
+            Are you super fond of online shopping because you hate crowded
+            supermarkets? Now you don't need to be worry as Blinkit is
+            delivering Namkeen Snacks at your doorstep superfast with easy
+            returns for your complete peace of mind. Get Namkeen Snacks
+            delivered to your home in minutes. you can check Namkeen Snacks
+            price before buying.
+          </p>
+          <p
+            style="
+              color: grey;
+              font-size: 12px;
+              margin-top: 12px;
+              margin-bottom: 5px;
+            "
+          >
+            We deliver Namkeen Snacks at Delhi, Gurgaon, Kolkata, Lucknow,
+            Mumbai, Bengaluru, Ahmedabad, Noida, Ghaziabad, Faridabad,
+            Hyderabad, Jaipur, Pune, Chennai, Chandigarh, Ludhiana, Vadodara,
+            Meerut, Kanpur, Panchkula, Kharar, Amritsar, Bhopal, Indore,
+            Zirakpur, Jalandhar, Dehradun, Agra, Mohali, Goa, Patiala, Sonipat,
+            Bhiwadi, Kota, Rohtak, Bahadurgarh, Haridwar, Bathinda, Kochi,
+            Jodhpur
+          </p>
+          <p style="font-size: 12px; margin-bottom: 100px">
+            <span style="color: grey"
+              >Buy from several popular brands like </span
+            ><span style="color: darkgreen"
+              >Let's Try, Shrego, Sweet Karam Coffee.</span
+            >
+          </p>
+        </div>
+        <div class="parenttt-2">
+          <h3 style="font-weight: 500; margin-bottom: 20px">
+            Namkeen Snacks Price List
+          </h3>
+          <p style="font-size: 13px; color: grey">Namkeen Snacks</p>
+          <ol>
+            <li>Veerabhadra Chakodi / Chakli</li>
+            <li>Haldiram's Nagpur Salted Fried Peanuts</li>
+            <li>Haldiram's Soya Sticks</li>
+            <li>Veerabhadra Jangri Murukku Namkeen - Pack of 2</li>
+            <li>Veerabhadra Butter Murukku Namkeen</li>
+            <li>Veerabhadra Masala Peanuts - Pack of 2</li>
+            <li>Haldiram's Nagpur Mini Bhakarwadi Namkeen - Pack of 2</li>
+            <li>Haldiram's Nagpur Tasty Peanuts</li>
+            <li>Veerabhadra Masala Murukku Namkeen</li>
+            <li>Jabsons Tandoori Roasted Peanuts</li>
+          </ol>
+        </div>
+        <div class="parenttt-3">
+          <strong style="font-weight: 500">Price</strong>
+          <ul>
+            <li>Rs.70</li>
+            <li>Rs.55</li>
+            <li>Rs.75</li>
+            <li>Rs.60</li>
+            <li>Rs.55</li>
+            <li>Rs.129</li>
+            <li>Rs.119</li>
+            <li>Rs.45</li>
+            <li>Rs.119</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <div class="footer-mid">
+        <div class="footer-mid-row-1">
+          <div class="footer-mid-left">
+            <h3>Useful Links</h3>
+            <div class="usefull-links">
+              <ul>
+                <li><a href="">Blog</a></li>
+                <li><a href="">Privacy</a></li>
+                <li><a href="">Terms</a></li>
+                <li><a href="">FAQs</a></li>
+                <li><a href="">Security</a></li>
+                <li><a href="">Contact</a></li>
+              </ul>
+              <ul>
+                <li><a href="">Partner</a></li>
+                <li><a href="">Franchise</a></li>
+                <li><a href="">Seller</a></li>
+                <li><a href="">Warehouse</a></li>
+                <li><a href="">Deliver</a></li>
+                <li><a href="">Resources</a></li>
+              </ul>
+              <ul>
+                <li><a href="">Recipes</a></li>
+                <li><a href="">Recipes</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="footer-mid-right">
+            <div class="foot-right-heading">
+              <h3>Categories</h3>
+              <a href="">See All</a>
+            </div>
+            <div class="usefull-links">
+              <ul>
+                <li><a href="">Vegetables & Fruits</a></li>
+                <li><a href="">Cold Drinks & Juices</a></li>
+                <li><a href="">Bakery & Biscuits </a></li>
+                <li><a href=""> Sweet Tooth Dry Fruits, Masala & Oil</a></li>
+                <li><a href="">Paan Corner</a></li>
+                <li><a href="">Pharma & Wellness</a></li>
+                <li><a href=""> Cleaning Essentials Ice Creams</a></li>
+                <li><a href="">Beauty & Cosmetics</a></li>
+              </ul>
+              <ul>
+                <li><a href="">Partner</a></li>
+                <li><a href="">Franchise</a></li>
+                <li><a href="">Seller</a></li>
+                <li><a href="">Warehouse</a></li>
+                <li><a href="">Deliver</a></li>
+                <li><a href="">Resources</a></li>
+              </ul>
+              <ul>
+                <li><a href=""> Electronics & Electricals</a></li>
+                <li><a href=""> Toys & Games</a></li>
+                <li><a href="">Pet Care</a></li>
+                <li><a href="">Home & Office</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="footer-mid-row2">
+          <p>© Blink Commerce Private Limited, 2016-2025</p>
+          <div class="jagga">
+            <h5>Download App</h5>
+            <img
+              width="100"
+              src="https://blinkit.com/d61019073b700ca49d22.png "
+              alt=""
+            />
+            <img
+              width="100"
+              src="https://blinkit.com/8ed033800ea38f24c4f0.png"
+              alt=""
+            />
+          </div>
+          <div class="slinks">
+            <i class="fa-brands fa-facebook-f"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-invision"></i>
+          </div>
+        </div>
+        <div class="footer-mid-row3">
+          <p>
+            “Blinkit” is owned & managed by "Blink Commerce Private Limited" and
+            is not related, linked or interconnected in whatsoever manner or
+            nature, to “GROFFR.COM” which is a real estate services business
+            operated by “Redstone Consultancy Services Private Limited”.
+          </p>
+        </div>
+      </div>
+    </footer>
+    <script src="index.js"></script>
+  </body>
+</html> 

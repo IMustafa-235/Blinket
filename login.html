@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+    .login-part {
+      border-radius: 13px;
+      width: 520px;
+      height: 330px;
+      background-color: white;
+      box-shadow: 0px 0px 2px 0px #ccc;
+      position: relative;
+    }
+    .parent {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      position: relative;
+    }
+
+    .shapa {
+      position: absolute;
+      left: 12px;
+      top: 12px;
+      font-size: larger;
+    }
+    .imagewala {
+      text-align: center;
+      display: flex;
+      align-items: center;
+      padding-top: 20px;
+      margin-right: 10px;
+    }
+    .parent h2 {
+      margin-top: 15px;
+      margin-bottom: 13px;
+    }
+    .parent input {
+      height: 35px;
+      border-radius: 5px;
+      width: 230px;
+      padding: 10px;
+      border: none;
+      outline: none;
+      font-family: "Poppins", sans-serif !important;
+    }
+    .parent input:focus {
+      border: none;
+      outline: none;
+      font-family: "Poppins", sans-serif;
+    }
+    .g {
+      padding: 0.25rem;
+      border-radius: 0.75rem;
+      margin-top: 15px;
+      font-size: 14px;
+      display: flex;
+      border: 1px solid #ccc;
+      outline: 1px solid #ccc;
+      align-items: center;
+    }
+    .continue {
+      background-color: lightgrey;
+      color: white;
+      width: 50%;
+      margin-top: 15px;
+      height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 10px;
+    }
+    .login-last {
+      margin-top: 14px;
+    }
+  </style>
+  <body>
+    <section class="login-part">
+      <div class="parent">
+        <div class="shapa"><i class="fa-solid fa-arrow-left"></i></div>
+        <div class="imagewala">
+          <img
+            src="https://cdn.grofers.com/layout-engine/2023-11/app_logo.svg"
+            alt=""
+          />
+        </div>
+        <h2>India's last minute app</h2>
+        <p>Log in or Sign up</p>
+        <div class="g">
+          <p style="font-weight: 500">+91</p>
+          <input type="text" placeholder="Enter mobile number" />
+        </div>
+        <div class="continue"><p>Continue</p></div>
+        <div class="login-last">
+          <p>
+            By continuing, you agree to our
+            <span style="border-bottom: dotted">Terms of service</span> &
+            <span style="border-bottom: dotted">Privacy policy</span>
+          </p>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
